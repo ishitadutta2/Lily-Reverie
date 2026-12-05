@@ -2,7 +2,7 @@
 
 A procedurally generated bouquet of lilies, rendered in real time as a living point cloud with WebGL. No libraries, no build step, no assets: every petal, stamen, leaf and stem is generated from code.
 
-**[View the live demo](https://ishitadutta2.github.io/lily-reverie/)**
+**[View the live demo](https://ishitadutta2.github.io/Lily-Reverie/)**
 
 ![Lily Reverie preview](docs/preview.png)
 
