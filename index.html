@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A procedurally generated bouquet of lilies rendered as an animated WebGL point cloud.">
+  <meta name="theme-color" content="#000000">
+  <title>Lily Reverie</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BA%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <canvas id="gl" aria-label="Animated point-cloud bouquet of lilies" role="img"></canvas>
+
+  <p id="fallback" class="message" hidden>WebGL is required to view this piece. Please try a recent version of Chrome, Firefox, Safari or Edge.</p>
+  <noscript><p class="message">JavaScript is required to view this piece.</p></noscript>
+
+  <script src="src/lily.js"></script>
+</body>
+</html>

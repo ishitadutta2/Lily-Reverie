@@ -1,0 +1,16 @@
+{
+  "name": "lily-reverie",
+  "version": "1.0.0",
+  "description": "A procedurally generated bouquet of lilies rendered as an animated WebGL point cloud.",
+  "private": true,
+  "author": "ishitadutta2 (https://github.com/ishitadutta2)",
+  "homepage": "https://ishitadutta2.github.io/lily-reverie/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ishitadutta2/lily-reverie.git"
+  },
+  "scripts": {
+    "start": "npx --yes serve . -l 3000"
+  },
+  "keywords": ["webgl", "generative-art", "point-cloud", "creative-coding", "lily"]
+}
